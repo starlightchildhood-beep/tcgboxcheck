@@ -1,2 +1,2 @@
 :HL["/tcgboxcheck/_next/static/chunks/0jgvrgys2k6_0.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"91Eye2P-eaOMeG1BaxRwt"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"01hwmc_1GvyRZzCZ_3BPl"}

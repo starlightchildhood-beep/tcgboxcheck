@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[53758,["/tcgboxcheck/_next/static/chunks/0xb0m9dkh6uq..js","/tcgboxcheck/_next/static/chunks/0t_52yd6xfkno.js","/tcgboxcheck/_next/static/chunks/09qzmpp-i7aai.js"],"default"]
+3:I[77684,["/tcgboxcheck/_next/static/chunks/0xb0m9dkh6uq..js","/tcgboxcheck/_next/static/chunks/0t_52yd6xfkno.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"productId":"pkmn-tcg-DP3-SD"}],[["$","script","script-0",{"src":"/tcgboxcheck/_next/static/chunks/09qzmpp-i7aai.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"01hwmc_1GvyRZzCZ_3BPl"}
+5:null

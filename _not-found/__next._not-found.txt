@@ -2,4 +2,4 @@
 2:I[46954,["/tcgboxcheck/_next/static/chunks/0xb0m9dkh6uq..js","/tcgboxcheck/_next/static/chunks/0t_52yd6xfkno.js"],"default"]
 3:I[88755,["/tcgboxcheck/_next/static/chunks/0xb0m9dkh6uq..js","/tcgboxcheck/_next/static/chunks/0t_52yd6xfkno.js"],"default"]
 4:[]
-0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"91Eye2P-eaOMeG1BaxRwt"}
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"01hwmc_1GvyRZzCZ_3BPl"}
