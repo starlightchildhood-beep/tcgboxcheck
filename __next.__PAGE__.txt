@@ -1,9 +1,9 @@
 1:"$Sreact.fragment"
 2:I[77839,["/tcgboxcheck/_next/static/chunks/0xb0m9dkh6uq..js","/tcgboxcheck/_next/static/chunks/0t_52yd6xfkno.js"],"ClientPageRoot"]
-3:I[22349,["/tcgboxcheck/_next/static/chunks/0xb0m9dkh6uq..js","/tcgboxcheck/_next/static/chunks/0t_52yd6xfkno.js","/tcgboxcheck/_next/static/chunks/0j05hg0ap.xcz.js"],"default"]
+3:I[22349,["/tcgboxcheck/_next/static/chunks/0xb0m9dkh6uq..js","/tcgboxcheck/_next/static/chunks/0t_52yd6xfkno.js","/tcgboxcheck/_next/static/chunks/0k5wgcn0mp8bf.js"],"default"]
 6:I[77684,["/tcgboxcheck/_next/static/chunks/0xb0m9dkh6uq..js","/tcgboxcheck/_next/static/chunks/0t_52yd6xfkno.js"],"OutletBoundary"]
 7:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/tcgboxcheck/_next/static/chunks/0j05hg0ap.xcz.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"01hwmc_1GvyRZzCZ_3BPl"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/tcgboxcheck/_next/static/chunks/0k5wgcn0mp8bf.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"miLNxpt-tX2cnVX2umtc1"}
 4:{}
 5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
 8:null
