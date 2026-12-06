@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[53758,["/tcgboxcheck/_next/static/chunks/0xb0m9dkh6uq..js","/tcgboxcheck/_next/static/chunks/0t_52yd6xfkno.js","/tcgboxcheck/_next/static/chunks/0zcb_~_-~cb6v.js"],"default"]
+3:I[77684,["/tcgboxcheck/_next/static/chunks/0xb0m9dkh6uq..js","/tcgboxcheck/_next/static/chunks/0t_52yd6xfkno.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"productId":"15535"}],[["$","script","script-0",{"src":"/tcgboxcheck/_next/static/chunks/0zcb_~_-~cb6v.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"91Eye2P-eaOMeG1BaxRwt"}
+5:null
